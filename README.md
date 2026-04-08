@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h1 align="center">Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"></h1>
+<h1 align="center">Hey there! <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueXNoY2V3bm9ia3ZleXp6Ym85ZzR3eXNidm91Y2Z0Z3p6czJ6biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"></h1>
   
 ```bash
 > nxfu@github ~ $ neofetch
