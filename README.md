@@ -18,7 +18,7 @@ nxfu
 </h1>
 
 <p align="center">
-  <img src="./jojos.gif" alt="JoJo" width="700">
+  <img src="./jojos.gif" alt="JoJo" width="200">
 </p>
 
 ```bash
