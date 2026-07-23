@@ -21,6 +21,8 @@ nxfu
   <img src="./jojos.gif" alt="JoJo" width="200">
 </p>
 
+<br> </br>
+
 ```bash
 > nxfu@github ~ $ neofetch
 ```
@@ -43,8 +45,8 @@ Alias: @nxfu
 <p align="center">
   <samp>
     <a href="https://gaury.dev"><strong>website</strong></a> |
-    <a href="https://gaury.dev/blog"><strong>blogs & research</strong></a> |
-    <a href="https://x.com/0xgawrav"><strong>x (twitter)</strong></a> |
+    <a href="https://gaury.dev/blog"><strong>blogs</strong></a> |
+    <a href="https://x.com/0xgawrav"><strong>x</strong></a> |
     <a href="mailto:hello@gaury.dev"><strong>email</strong></a>
   </samp>
 </p>
