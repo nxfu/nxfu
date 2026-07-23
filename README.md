@@ -13,13 +13,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h1 align="center">Hey there! <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueXNoY2V3bm9ia3ZleXp6Ym85ZzR3eXNidm91Y2Z0Z3p6czJ6biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"></h1>
-  
+<h1 align="center" style="font-size:64px;">
+nxfu
+</h1>
+
+<p align="center">
+  <img src="./jojos.gif" alt="JoJo" width="700">
+</p>
+
 ```bash
 > nxfu@github ~ $ neofetch
 ```
 
-```py
+```yaml
 nxfu@github
 ------------
 OS: Arch Linux x86_64
@@ -33,3 +39,12 @@ Memory: 8008 MiB / 65536 MiB
 Languages: Python, JS, C++, Rust, Go
 Alias: @nxfu
 ```
+  
+<p align="center">
+  <samp>
+    <a href="https://gaury.dev"><strong>website</strong></a> |
+    <a href="https://gaury.dev/blog"><strong>blogs & research</strong></a> |
+    <a href="https://x.com/0xgawrav"><strong>x (twitter)</strong></a> |
+    <a href="mailto:hello@gaury.dev"><strong>email</strong></a>
+  </samp>
+</p>
