@@ -13,22 +13,22 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h1 align="center" style="font-size:64px;">
-nxfu
+<h1 align="center">
+gaurav | nxfu
 </h1>
 
 <p align="center">
-  <img src="./jojos.gif" alt="JoJo" width="200">
+  <img src="./jojos.gif" alt="JoJo" width="200" />
 </p>
 
-<br> </br>
+---
 
 ```bash
-> nxfu@github ~ $ neofetch
+> gaurav@github ~ $ neofetch
 ```
 
 ```yaml
-nxfu@github
+gaurav@github
 ------------
 OS: Arch Linux x86_64
 Kernel: 6.14.2-arch1-1
@@ -41,7 +41,9 @@ Memory: 8008 MiB / 65536 MiB
 Languages: Python, JS, C++, Rust, Go
 Alias: @nxfu
 ```
-  
+
+---
+
 <p align="center">
   <samp>
     <a href="https://gaury.dev"><strong>website</strong></a> |
