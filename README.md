@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 -->
 
 <h1 align="center">
-gaurav | nxfu
+gaury | nxfu
 </h1>
 
 <p align="center">
@@ -24,11 +24,11 @@ gaurav | nxfu
 ---
 
 ```bash
-> gaurav@github ~ $ neofetch
+> gaury@github ~ $ neofetch
 ```
 
 ```yaml
-gaurav@github
+gaury@github
 ------------
 OS: Arch Linux x86_64
 Kernel: 6.14.2-arch1-1
