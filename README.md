@@ -48,7 +48,7 @@ Alias: @nxfu
   <samp>
     <a href="https://gaury.dev"><strong>website</strong></a> |
     <a href="https://gaury.dev/blog"><strong>blogs</strong></a> |
-    <a href="https://x.com/0xgawrav"><strong>x</strong></a> |
-    <a href="mailto:hello@gaury.dev"><strong>email</strong></a>
+    <a href="https://x.com/0xnxfu"><strong>x</strong></a> |
+    <a href="mailto:yo@gaury.dev"><strong>email</strong></a>
   </samp>
 </p>
